@@ -290,7 +290,7 @@ export const App: React.FC = () => {
     <div
       className={
         activeTab === 'booster'
-          ? 'h-[100dvh] max-h-[100dvh] overflow-hidden flex flex-col justify-between overscroll-none'
+          ? 'min-h-[100dvh] overflow-x-hidden overflow-y-auto flex flex-col justify-between'
           : 'min-h-[100dvh] flex flex-col justify-between pb-8'
       }
     >
@@ -479,7 +479,7 @@ export const App: React.FC = () => {
       <main
         className={
           activeTab === 'booster'
-            ? 'flex-1 min-h-0 w-full flex flex-col overflow-hidden'
+            ? 'flex-1 min-h-0 w-full flex flex-col overflow-x-hidden overflow-y-auto'
             : 'flex-1 flex flex-col justify-center'
         }
       >
