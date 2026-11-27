@@ -362,7 +362,8 @@ export const App: React.FC = () => {
                 className="px-2 py-1.5 rounded-xl bg-amber-400/20 active:bg-amber-400/35 border border-amber-400/60 text-[11px] font-extrabold text-amber-200 flex items-center gap-1 shadow-sm"
               >
                 <Smartphone className="w-3.5 h-3.5 text-amber-400" />
-                <span>App</span>
+                {/* libellé masqué sur iPhone étroit : l'en-tête débordait (bouton son coupé) */}
+                <span className="hidden min-[400px]:inline">App</span>
               </button>
 
               <button
